@@ -43,9 +43,28 @@
 - PyQt5 库
 - Pillow 库
 
-## 安装指南
+## 下载与Release
 
-### 方法一：使用Python运行（推荐开发者）
+### 最新版本下载
+
+**推荐使用Release版本**：直接从GitHub Releases页面下载最新的可执行文件，无需安装Python环境。
+
+📥 **下载地址**：https://github.com/zhangzhihao-blog/NJUSEwork2/releases
+
+**当前最新版本**：v1.0.0
+- 包含所有功能修复和优化
+- 可直接运行的Windows可执行文件
+- 无需安装Python环境
+
+### 安装指南
+
+#### 方法一：使用Release版本（最推荐）
+
+1. 访问 [Releases页面](https://github.com/zhangzhihao-blog/NJUSEwork2/releases)
+2. 下载最新版本的 `image_watermark_app.exe` 文件
+3. 双击运行即可使用
+
+#### 方法二：使用Python运行（开发者）
 
 1. 确保已安装 Python 3.6 或更高版本
 2. 安装依赖库：
@@ -59,9 +78,23 @@
    python image_watermark_app.py
    ```
 
-### 方法二：使用可执行文件运行（最方便）
+#### 方法三：从源码构建
 
-直接双击 `dist/image_watermark_app.exe` 文件即可运行，无需安装Python环境。
+1. 克隆仓库：
+   ```bash
+   git clone https://github.com/zhangzhihao-blog/NJUSEwork2.git
+   cd NJUSEwork2
+   ```
+2. 安装依赖：
+   ```bash
+   pip install -r requirements.txt
+   pip install pyinstaller
+   ```
+3. 构建可执行文件：
+   ```bash
+   pyinstaller image_watermark_app.spec
+   ```
+4. 运行生成的可执行文件：`dist/image_watermark_app.exe`
 
 ## 使用教程
 
@@ -133,7 +166,14 @@
 
 ## 更新日志
 
-### v2.0 (最新)
+### v1.0.0 (最新 Release版本)
+- **Release发布**：首个正式Release版本，提供可直接运行的Windows可执行文件
+- **导入文件夹功能修复**：增强异常处理和文件类型检查，添加错误提示
+- **导出图片安全机制**：修复prevent_overwrite属性未初始化问题，防止覆盖原图
+- **文档完善**：更新README.md，添加详细的下载和使用说明
+- **GitHub Release**：支持从GitHub Releases页面直接下载可执行文件
+
+### v2.0
 - **批量图片处理**：支持多张图片批量导入和处理
 - **图片拖拽排序**：支持在左侧图片列表中拖拽调整图片顺序
 - **独立水印设置**：每张图片可设置不同的水印参数
