@@ -38,7 +38,7 @@ Thumbs.db
 
 # Build files
 build/
-dist/
+# dist/
 *.egg-info/
 
 # Test files
